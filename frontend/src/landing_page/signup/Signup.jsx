@@ -29,7 +29,7 @@ const handleSubmit = async (e) => {
         console.log(response.data);
         alert("Signup successful! Please login to continue.");
 
-        window.location.href = "http://localhost:5173";
+        window.location.href = "https://zerodha-frontend-kyng.onrender.com/";
 
     } catch (error) {
         console.log(error);
