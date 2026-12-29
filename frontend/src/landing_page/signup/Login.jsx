@@ -31,7 +31,7 @@ const handleSubmit = async (e) => {
     
 
 
-        window.location.href = "http://localhost:3000";
+        window.location.href = "https://zerodha-dashboard-x5p4.onrender.com/";
         
     } catch (error) {
         console.log(error);

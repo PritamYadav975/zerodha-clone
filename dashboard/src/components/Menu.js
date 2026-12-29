@@ -25,7 +25,7 @@ const handleLogout = async () => {
             { withCredentials: true }
         );
 
-        window.location.href = "http://localhost:5173";
+        window.location.href = "https://zerodha-backend-2x5e.onrender.com";
 
     } catch (error) {
         console.log("Logout failed:", error);

@@ -18,7 +18,7 @@ app.use(
   cors({
     origin: [
       "http://localhost:3000",
-      "http://localhost:5173",
+      "https://zerodha-backend-2x5e.onrender.com",
       "https://zerodha-frontend-kyng.onrender.com",
       "https://zerodha-dashboard-x5p4.onrender.com",
     ],
