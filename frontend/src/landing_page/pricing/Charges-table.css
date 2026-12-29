@@ -1,0 +1,48 @@
+
+.charges-table {
+    width: 100%;
+    table-layout: fixed;
+    border:1px solid  #ecebeb ;
+    
+    
+}
+
+.charges-table th,
+.charges-table td {
+    padding: 22px 15px;
+    vertical-align: middle;
+    font-size: 16px;
+    color: #424242;
+    line-height: 1.7;
+}
+
+.charges-table thead th {
+    font-weight: 500;
+    color: #0d0d0d;
+}
+
+.charges-table tbody th {
+    font-weight: 400;
+    width: 15%;
+}
+
+.charges-table tbody td {
+    width: 21.25%;
+}
+
+
+
+
+
+/* Navigation tabs */
+.nav-tabs .nav-link {
+    color: #666;
+    padding: 12px 25px;
+    border: none;
+}
+
+.nav-tabs .nav-link.active {
+    color: #387ed1;
+    border-bottom: 2px solid #387ed1;
+    background: transparent;
+}

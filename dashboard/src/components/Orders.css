@@ -1,0 +1,73 @@
+.orders {
+  width: 100%;
+  padding: 30px 40px;
+  color: #424242;
+  font-family: Arial, sans-serif;
+}
+
+.orders h3 {
+  font-size: 20px;
+  font-weight: 500;
+  margin-bottom: 25px;
+}
+
+.orders table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  background-color: #fff;
+}
+
+.orders th {
+  color: #9b9b9b;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 15px 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.orders td {
+  padding: 16px 12px;
+  font-size: 14px;
+  border-bottom: 1px solid #f1f1f1;
+}
+
+.orders tbody tr:hover {
+  background-color: #fafafa;
+}
+
+.orders .no-orders {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.orders .no-orders p {
+  color: #9b9b9b;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.orders .no-orders .btn {
+  display: inline-block;
+  background-color: #387ed1;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 3px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.orders .no-orders .btn:hover {
+  background-color: #2c65a8;
+}
+
+@media (max-width: 768px) {
+  .orders {
+    padding: 20px 12px;
+    overflow-x: auto;
+  }
+
+  .orders table {
+    min-width: 550px;
+  }
+}
