@@ -20,7 +20,7 @@ const Menu = () => {
 const handleLogout = async () => {
     try {
         await axios.post(
-            "http://localhost:3002/auth/logout",
+            "https://zerodha-backend-2x5e.onrender.com/auth/logout",
             {},
             { withCredentials: true }
         );

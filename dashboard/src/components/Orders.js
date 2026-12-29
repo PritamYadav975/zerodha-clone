@@ -7,7 +7,7 @@ const Orders = () => {
 
   useEffect(() => {
     axios
-      .get("http://localhost:3002/allOrders")
+      .get("https://zerodha-backend-2x5e.onrender.com/allOrders")
       .then((res) => {
         setOrders(res.data);
       })

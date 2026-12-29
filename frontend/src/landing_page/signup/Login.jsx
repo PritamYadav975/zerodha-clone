@@ -21,7 +21,7 @@ const handleSubmit = async (e) => {
 
     try {
         const response = await axios.post(
-            "http://localhost:3002/auth/login",
+            "https://zerodha-backend-2x5e.onrender.com/auth/login",
             formData
         );
 
