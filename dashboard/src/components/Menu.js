@@ -16,21 +16,21 @@ const Menu = () => {
  
   const menuClass = "menu";
   const activeMenuClass = "menu selected";
-   
-const handleLogout = async () => {
-    try {
-        await axios.post(
-            "https://zerodha-backend-2x5e.onrender.com/auth/logout",
-            {},
-            { withCredentials: true }
-        );
+  
+  const handleLogout = async () => {
+  try {
+    await axios.post(
+      "https://zerodha-backend-2x5e.onrender.com/auth/logout",
+      {},
+      { withCredentials: true }
+    );
 
-        window.location.href = "https://zerodha-backend-2x5e.onrender.com";
-
-    } catch (error) {
-        console.log("Logout failed:", error);
-    }
+    window.location.href = "https://zerodha-frontend-kyng.onrender.com/";
+  } catch (error) {
+    console.log("Logout failed:", error);
+  }
 };
+
 
   return (
     <div className="menu-container">
