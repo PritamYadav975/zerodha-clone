@@ -14,13 +14,17 @@ const PORT=process.env.PORT||3002;
 const uri=process.env.MONGODB_URL;
 const app=express();
 
-app.use(cors({
+app.use(
+  cors({
     origin: [
-        "http://localhost:3000",
-        "http://localhost:5173"
+      "http://localhost:3000",
+      "http://localhost:5173",
+      "https://zerodha-frontend-kyng.onrender.com",
+      "https://zerodha-dashboard-x5p4.onrender.com",
     ],
-    credentials: true
-}));
+    credentials: true,
+  })
+);
 app.use(express.json());
 // app.use(express.urlencoded({ extended: true }));
 app.use(cookieParser());
